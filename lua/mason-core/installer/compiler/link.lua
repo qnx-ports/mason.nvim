@@ -109,6 +109,9 @@ local bin_delegates = {
             )
         end)
     end,
+    ["apk"] = function(target)
+        return require("mason-core.installer.managers.apk").bin_path(target)
+    end,
     ["nuget"] = function(target)
         return require("mason-core.installer.managers.nuget").bin_path(target)
     end,

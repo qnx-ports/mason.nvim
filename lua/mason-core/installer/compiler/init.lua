@@ -24,6 +24,7 @@ function M.register_compiler(id, compiler)
     COMPILERS[id] = compiler
 end
 
+M.register_compiler("apk", _.lazy_require "mason-core.installer.compiler.compilers.apk")
 M.register_compiler("cargo", _.lazy_require "mason-core.installer.compiler.compilers.cargo")
 M.register_compiler("composer", _.lazy_require "mason-core.installer.compiler.compilers.composer")
 M.register_compiler("gem", _.lazy_require "mason-core.installer.compiler.compilers.gem")
